@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-20
+
+### Changed
+
+- Republished with updated package metadata. No functional changes since
+  0.1.0, which has been unpublished from npm.
+
 ## [0.1.0] - 2026-11-16
 
 ### Added

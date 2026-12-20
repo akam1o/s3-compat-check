@@ -80,7 +80,7 @@ npx s3-compat-check --endpoint http://localhost:9000 --bucket test-bucket
 ダウンロードします。**Node.js 22.12 以降**が必要です。
 
 `npx` は、ローカルにインストール済みのバージョンやキャッシュを優先して使います。
-結果を再現できるようにするには、`npx s3-compat-check@0.1.0` のようにバージョンを
+結果を再現できるようにするには、`npx s3-compat-check@0.1.1` のようにバージョンを
 明示してください。
 
 プロジェクトや CI でバージョンを固定する場合:
@@ -235,7 +235,7 @@ checksum を一度も返さない（PUT でも HEAD でも）ことを指しま�
 {
   "schemaVersion": "1.0",
   "tool": "s3-compat-check",
-  "toolVersion": "0.1.0",
+  "toolVersion": "0.1.1",
   "ok": false,
   "aborted": false,
   "startedAt": "2026-01-01T00:00:00.000Z",
@@ -294,7 +294,7 @@ JSON 出力は次のとおりです。
 {
   "schemaVersion": "1.0",
   "tool": "s3-compat-check",
-  "toolVersion": "0.1.0",
+  "toolVersion": "0.1.1",
   "ok": false,
   "error": { "type": "environment", "message": "Bucket \"test-bucket\" does not exist" }
 }

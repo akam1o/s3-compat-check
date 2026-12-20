@@ -83,7 +83,7 @@ package on first use. Requires **Node.js 22.12 or later**.
 
 `npx` prefers a version that is already installed locally or cached. For
 reproducible results, request a version explicitly, e.g.
-`npx s3-compat-check@0.1.0`.
+`npx s3-compat-check@0.1.1`.
 
 To pin a version in a project or CI:
 
@@ -233,7 +233,7 @@ renamed without bumping `schemaVersion`.
 {
   "schemaVersion": "1.0",
   "tool": "s3-compat-check",
-  "toolVersion": "0.1.0",
+  "toolVersion": "0.1.1",
   "ok": false,
   "aborted": false,
   "startedAt": "2026-01-01T00:00:00.000Z",
@@ -292,7 +292,7 @@ credentials), the JSON output is:
 {
   "schemaVersion": "1.0",
   "tool": "s3-compat-check",
-  "toolVersion": "0.1.0",
+  "toolVersion": "0.1.1",
   "ok": false,
   "error": { "type": "environment", "message": "Bucket \"test-bucket\" does not exist" }
 }

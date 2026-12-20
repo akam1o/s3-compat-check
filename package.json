@@ -1,6 +1,6 @@
 {
   "name": "s3-compat-check",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "S3 compatibility smoke tests in seconds. Check that an S3-compatible object storage implements the basic S3 API correctly.",
   "keywords": [
     "s3",
