@@ -11,8 +11,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Republished with updated package metadata. No functional changes since
-  0.1.0, which has been unpublished from npm.
+- No functional changes since 0.1.0. 0.1.0 has been unpublished from npm; use
+  0.1.1 or later.
+- Version examples in the README updated to 0.1.1.
 
 ## [0.1.0] - 2026-11-16
 
